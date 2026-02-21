@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Bancário Ultra</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<canvas id="particlesCanvas"></canvas>
+
+<div class="auth-wrapper">
+    <div class="card" id="authCard">
+        <div class="card-header">
+            <h2 id="cardTitle">Login</h2>
+            <div class="toggle-links">
+                <a href="#" id="showLogin">Login</a> |
+                <a href="#" id="showRegister">Cadastro</a>
+            </div>
+        </div>
+        <div class="card-body">
+            <!-- Login -->
+            <form id="loginForm" class="active">
+                <label>Email: <input type="email" id="loginEmail" required></label>
+                <label>Senha: <input type="password" id="loginPassword" required></label>
+                <button type="submit">Entrar</button>
+            </form>
+
+            <!-- Cadastro -->
+            <form id="registerForm">
+                <label>Email: <input type="email" id="registerEmail" required></label>
+                <label>Senha: <input type="password" id="registerPassword" required></label>
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <div id="message"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Tela de boas-vindas -->
+<div class="container" id="welcomeContainer" style="display:none;">
+    <h1>Bem-vindo ao Sistema Bancário</h1>
+    <p id="welcomeUser"></p>
+    <button id="logoutBtn">Sair</button>
+</div>
+
+<script th:src="@{/script.js}"></script>
+</body>
+</html>
